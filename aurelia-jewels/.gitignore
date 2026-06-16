@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.*
+*.token
+
+# Shopify
+.shopify/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# ── Secrets (NEVER commit) ──
+.env
+.env.*
+!.env.example
+*.token
+*.secret
+
+# ── Dependencies / build ──
+node_modules/
+.shopify/
+
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+*.log
