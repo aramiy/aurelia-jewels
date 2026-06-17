@@ -78,4 +78,31 @@
   .header__drawer .menu-toggle,
   .header__drawer summary,
   .header__drawer button { display: inline-flex !important; }
+
+  /* ---- Category cards: reference look (soft tint + centered label + gold arrow) ---- */
+  /* Soft lavender background behind each category image */
+  .collection-card,
+  .collection-card__media,
+  [class*="collection-card"] img {
+    background-color: #F4F1FA;
+    border-radius: 6px;
+  }
+  /* Centered category label + gold arrow after the title */
+  .collection-card a,
+  .collection-card__content { text-align: center; }
+  .collection-card p,
+  .collection-card__content p {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--lumiere-heading-font) !important;
+    font-size: 1.15rem;
+  }
+  .collection-card p::after,
+  .collection-card__content p::after {
+    content: "\2192"; /* → */
+    color: var(--lumiere-gold);
+    transition: transform 0.3s ease;
+  }
+  .collection-card:hover p::after { transform: translateX(4px); }
 {% endstyle %}
