@@ -4,6 +4,15 @@
     class="shopify-design-mode"
   {% endif %}
   lang="{{ request.locale.iso_code }}"
+  {%- liquid
+    assign rtl_locales = 'ar,he,fa,ur,yi'
+    assign lang_root = request.locale.iso_code | split: '-' | first
+    if rtl_locales contains lang_root
+      echo 'dir="rtl"'
+    else
+      echo 'dir="ltr"'
+    endif
+  -%}
 >
   <head>
     {%- if settings.favicon != blank -%}
